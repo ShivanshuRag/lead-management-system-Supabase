@@ -1,0 +1,19 @@
+[
+  {
+    "company_name": "Acme Labs",
+    "contact_name": "Maya",
+    "channel": "email",
+    "approved_copy": "Subject: Fixing Acme Labs's workflow\n\nHi Maya, I saw how Acme Labs is tackling manual lead enrichment slowing down outbound follow-ups. We help VP of Growths achieve automated RSS signal enrichment and instant CRM routing without extra overhead. Teams typically cut manual handoffs within two weeks. Open to a quick 15-minute chat next week? Best,\nAlex",
+    "metrics": {
+      "body_words": 51,
+      "body_chars": 314,
+      "total_words": 56,
+      "total_chars": 352,
+      "subject_chars": 27,
+      "sentence_count": 5,
+      "has_subject": true
+    },
+    "attempts_used": 2,
+    "verified_at": "2026-12-03T07:17:35.639146+00:00"
+  }
+]

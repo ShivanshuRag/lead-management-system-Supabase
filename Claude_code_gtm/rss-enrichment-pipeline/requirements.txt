@@ -1,0 +1,5 @@
+feedparser>=6.0.14
+requests>=2.34.2
+python-dotenv>=1.2.4
+supabase>=2.34.1
+pytest>=9.2.0
